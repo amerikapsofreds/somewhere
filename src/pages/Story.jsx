@@ -1,0 +1,12 @@
+import { Link } from 'react-router-dom';
+import { ArrowUpRight, Heart } from 'lucide-react';
+import Photo from '../components/Photo';
+
+export default function Story() {
+  return <div className="story-page page-content">
+    <section className="story-hero"><Photo src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2200&q=90" alt="Amerika yolculuğuna benzeyen açık yol" loading="eager"/><div className="story-hero-shade"/><div className="wrap story-hero-copy"><span className="eyebrow light-eyebrow">HER ŞEY BİR HAYALLE BAŞLADI</span><h1>Bir gün<br/><span>Amerika'da.</span></h1><p>Bu sitenin arkasında çok basit bir istek var: gitmeyi çok istediğim bir yeri, henüz gidemeyenlerle birlikte keşfetmek.</p></div></section>
+    <section className="wrap story-content"><aside className="story-side"><span>NOT / 001</span><b>BAŞLANGIÇ HİKÂYESİ</b><i/></aside><article className="story-article"><p className="story-lead">Amerika'ya gitmeyi gerçekten çok istiyorum. New York'un sokaklarını görmek, hiç bilmediğim bir mahallede yürümek, küçük bir Amerikan kafesinde oturup etrafı izlemek, Kaliforniya yollarında kilometrelerce ilerlemek…</p><p>Ama bazen insanın gitmek istediği yerle bulunduğu yer arasında kocaman mesafeler oluyor. Bilet, zaman, para ve hayatın kendi şartları… Herkesin hayalini hemen gerçeğe dönüştürmesi mümkün olmuyor.</p><p>Bu site tam da bu yüzden ortaya çıktı. Benim gibi Amerika'yı merak eden, oranın sokaklarını, şehirlerini, doğasını ve günlük hayatını görmek isteyen insanlar için. Burada gerçek gezginlerin çektiği fotoğrafları, videoları ve yerlerin hikâyelerini bir araya getiriyorum.</p><p>Elbette ekrandan bakmak, orada olmanın yerini tutmaz. Ama bazen güzel bir fotoğraf, iyi çekilmiş bir yürüyüş videosu ya da hiç bilmediğin bir yerin hikâyesi insana kendini biraz daha yakın hissettirir.</p><blockquote>“Belki bugün sadece ekrandan bakıyoruz. Bir gün o sokaklarda gerçekten yürümek dileğiyle.”</blockquote><div className="story-signature"><span>BU HAYALİ PAYLAŞANLARA</span><b>Somewhere in America</b></div></article></section>
+    <section className="story-ending wrap"><div className="story-ending-icon"><Heart size={20}/></div><div><span className="eyebrow light-eyebrow">SEN DE KEŞFE KATIL</span><h2>Bir sonraki durağını <span>seç.</span></h2><p>Amerika kocaman. Daha görecek çok yer var.</p></div><Link to="/kesfet" className="button button-light">Keşfetmeye başla <ArrowUpRight size={17}/></Link></section>
+    <div className="story-credit wrap">MADE BY <b>REALEXANTOS</b></div>
+  </div>;
+}
